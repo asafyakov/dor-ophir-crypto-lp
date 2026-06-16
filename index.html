@@ -1,0 +1,1596 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>השקל הראשון שלי בקריפטו | דור אופיר</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --orange:    #F7931A;
+      --orange-hi: #FF9F1C;
+      --glow:      #FFB347;
+      --black:     #050505;
+      --dark:      #111111;
+      --dark2:     #1a1a1a;
+      --white:     #FFFFFF;
+      --text-muted: #aaaaaa;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Assistant', sans-serif;
+      background: var(--black);
+      color: var(--white);
+      font-size: 18px;
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    /* ─── LAYOUT ─── */
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    section {
+      padding: 80px 0;
+    }
+
+    /* ─── TYPOGRAPHY ─── */
+    .headline-primary {
+      font-size: clamp(28px, 5vw, 48px);
+      font-weight: 800;
+      line-height: 1.25;
+      color: var(--white);
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    .headline-secondary {
+      font-size: clamp(22px, 4vw, 34px);
+      font-weight: 800;
+      color: var(--white);
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .subheadline {
+      font-size: clamp(18px, 3vw, 24px);
+      font-weight: 600;
+      color: var(--orange-hi);
+      text-align: center;
+      margin-bottom: 16px;
+    }
+
+    .eyebrow {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-muted);
+      text-align: center;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 20px;
+    }
+
+    .body-text {
+      font-size: 18px;
+      font-weight: 400;
+      color: #cccccc;
+      line-height: 1.85;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .highlight {
+      font-size: clamp(18px, 2.5vw, 22px);
+      font-weight: 700;
+      color: var(--orange);
+      text-align: center;
+      margin: 24px 0;
+      line-height: 1.5;
+    }
+
+    .text-emotional {
+      font-size: 19px;
+      font-weight: 600;
+      color: #dddddd;
+      text-align: center;
+      line-height: 1.85;
+      margin-bottom: 20px;
+    }
+
+    .text-personal {
+      font-size: 18px;
+      font-weight: 400;
+      color: #bbbbbb;
+      text-align: center;
+      font-style: italic;
+      line-height: 1.85;
+      margin-bottom: 20px;
+    }
+
+    /* ─── DIVIDER ─── */
+    .section-divider {
+      width: 60px;
+      height: 3px;
+      background: linear-gradient(90deg, var(--orange), var(--glow));
+      margin: 0 auto 40px;
+      border-radius: 2px;
+    }
+
+    /* ─── HERO ─── */
+    #hero {
+      background: var(--black);
+      padding: 60px 0 80px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    #hero::before {
+      content: '';
+      position: absolute;
+      top: -120px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 600px;
+      height: 600px;
+      background: radial-gradient(ellipse, rgba(247,147,26,0.12) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .hero-media {
+      width: 100%;
+      max-width: 640px;
+      margin: 40px auto 0;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid rgba(247,147,26,0.2);
+      box-shadow: 0 0 60px rgba(247,147,26,0.08);
+    }
+
+    .hero-media img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* ─── CTA BUTTON ─── */
+    .cta-primary {
+      display: block;
+      width: fit-content;
+      margin: 32px auto;
+      padding: 20px 48px;
+      background: linear-gradient(135deg, var(--orange), var(--orange-hi));
+      color: var(--black);
+      font-family: 'Assistant', sans-serif;
+      font-size: 20px;
+      font-weight: 800;
+      text-decoration: none;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      text-align: center;
+      box-shadow: 0 0 40px rgba(247,147,26,0.35);
+      transition: all 0.25s ease;
+      line-height: 1.3;
+    }
+
+    .cta-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 0 60px rgba(247,147,26,0.55);
+    }
+
+    .cta-secondary {
+      display: block;
+      width: fit-content;
+      margin: 16px auto;
+      padding: 14px 36px;
+      background: transparent;
+      color: var(--orange);
+      font-family: 'Assistant', sans-serif;
+      font-size: 17px;
+      font-weight: 700;
+      text-decoration: none;
+      border: 2px solid var(--orange);
+      border-radius: 8px;
+      cursor: pointer;
+      text-align: center;
+      transition: all 0.25s ease;
+    }
+
+    .cta-secondary:hover {
+      background: rgba(247,147,26,0.08);
+    }
+
+    /* ─── PROBLEM SECTION ─── */
+    #problem {
+      background: var(--dark);
+    }
+
+    .negatives-list {
+      list-style: none;
+      max-width: 600px;
+      margin: 0 auto 32px;
+      text-align: center;
+    }
+
+    .negatives-list li {
+      font-size: 18px;
+      color: #cccccc;
+      padding: 10px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+      line-height: 1.6;
+    }
+
+    .negatives-list li:last-child { border-bottom: none; }
+
+    .video-wrapper {
+      max-width: 560px;
+      margin: 40px auto;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid rgba(247,147,26,0.2);
+      box-shadow: 0 0 40px rgba(247,147,26,0.08);
+      aspect-ratio: 9/16;
+      max-height: 400px;
+    }
+
+    .video-wrapper iframe {
+      width: 100%;
+      height: 100%;
+      display: block;
+      border: none;
+    }
+
+    /* ─── AUTHORITY ─── */
+    #authority {
+      background: var(--black);
+    }
+
+    .authority-quote {
+      background: var(--dark);
+      border-right: 4px solid var(--orange);
+      border-radius: 0 8px 8px 0;
+      padding: 24px 28px;
+      max-width: 640px;
+      margin: 0 auto 40px;
+    }
+
+    .authority-quote p {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--white);
+      line-height: 1.55;
+      text-align: center;
+    }
+
+    .authority-images-row {
+      display: flex;
+      gap: 16px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin: 28px 0;
+    }
+
+    .authority-img {
+      width: 100%;
+      max-width: 640px;
+      border-radius: 10px;
+      overflow: hidden;
+      margin: 20px auto;
+      border: 1px solid rgba(247,147,26,0.15);
+    }
+
+    .authority-img img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .authority-img-half {
+      width: calc(50% - 8px);
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid rgba(247,147,26,0.15);
+    }
+
+    .authority-img-half img {
+      width: 100%;
+      height: auto;
+      display: block;
+      object-fit: cover;
+    }
+
+    .credential-item {
+      max-width: 640px;
+      margin: 0 auto 32px;
+    }
+
+    .credential-item .body-text {
+      text-align: right;
+    }
+
+    .dor-photo {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid var(--orange);
+      box-shadow: 0 0 30px rgba(247,147,26,0.3);
+      display: block;
+      margin: 28px auto;
+    }
+
+    .anti-guru-box {
+      background: linear-gradient(135deg, rgba(247,147,26,0.08), rgba(247,147,26,0.03));
+      border: 1px solid rgba(247,147,26,0.25);
+      border-radius: 12px;
+      padding: 32px 28px;
+      max-width: 620px;
+      margin: 32px auto;
+      text-align: center;
+    }
+
+    /* ─── UNIQUE MECHANISM ─── */
+    #mechanism {
+      background: var(--dark);
+    }
+
+    .companies-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+      max-width: 640px;
+      margin: 40px auto;
+    }
+
+    .company-block {
+      background: var(--dark2);
+      border: 1px solid rgba(247,147,26,0.15);
+      border-radius: 12px;
+      padding: 32px 28px;
+      text-align: center;
+    }
+
+    .company-block .company-name {
+      font-size: 26px;
+      font-weight: 800;
+      color: var(--white);
+      margin-bottom: 16px;
+    }
+
+    .company-block img {
+      width: 100%;
+      max-height: 200px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 20px;
+    }
+
+    .company-stat {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--orange);
+      margin: 12px 0;
+    }
+
+    .inside-list {
+      list-style: none;
+      max-width: 520px;
+      margin: 32px auto;
+    }
+
+    .inside-list li {
+      font-size: 20px;
+      font-weight: 700;
+      color: #cccccc;
+      padding: 12px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.07);
+      text-align: center;
+    }
+
+    .inside-list li span.bold-orange {
+      color: var(--orange);
+      font-size: 22px;
+    }
+
+    /* ─── REAL ESTATE SECTION ─── */
+    #real-estate {
+      background: var(--black);
+    }
+
+    .re-quote {
+      font-size: clamp(24px, 4vw, 36px);
+      font-weight: 800;
+      color: var(--white);
+      text-align: center;
+      line-height: 1.35;
+      max-width: 640px;
+      margin: 0 auto 32px;
+    }
+
+    .re-quote span { color: var(--orange); }
+
+    /* ─── OFFER ─── */
+    #offer {
+      background: var(--dark);
+    }
+
+    .product-mockup {
+      width: 100%;
+      max-width: 560px;
+      margin: 0 auto 40px;
+      display: block;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid rgba(247,147,26,0.2);
+      box-shadow: 0 0 60px rgba(247,147,26,0.1);
+    }
+
+    .product-mockup img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* ─── BENEFITS ─── */
+    #benefits {
+      background: var(--black);
+    }
+
+    .benefit-list {
+      list-style: none;
+      max-width: 660px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .benefit-item {
+      background: var(--dark);
+      border: 1px solid rgba(247,147,26,0.12);
+      border-radius: 10px;
+      padding: 20px 24px;
+      font-size: 17px;
+      color: #dddddd;
+      line-height: 1.6;
+      text-align: right;
+    }
+
+    /* ─── SOCIAL PROOF ─── */
+    #social-proof {
+      background: var(--dark);
+    }
+
+    .proof-image {
+      width: 100%;
+      max-width: 640px;
+      margin: 24px auto;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid rgba(247,147,26,0.15);
+    }
+
+    .proof-image img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* ─── CURRICULUM ─── */
+    #curriculum {
+      background: var(--black);
+    }
+
+    .modules-list {
+      max-width: 660px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .module-card {
+      background: var(--dark);
+      border: 1px solid rgba(247,147,26,0.12);
+      border-radius: 12px;
+      padding: 28px 24px;
+    }
+
+    .module-number {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--orange);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 8px;
+    }
+
+    .module-title {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--white);
+      margin-bottom: 12px;
+    }
+
+    .module-desc {
+      font-size: 16px;
+      color: #aaaaaa;
+      line-height: 1.7;
+      margin-bottom: 16px;
+    }
+
+    .module-bullets {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .module-bullets li {
+      font-size: 15px;
+      color: #cccccc;
+      padding-right: 20px;
+      position: relative;
+    }
+
+    .module-bullets li::before {
+      content: '✅';
+      position: absolute;
+      right: 0;
+    }
+
+    /* ─── BONUSES ─── */
+    #bonuses {
+      background: var(--dark);
+    }
+
+    .bonus-stack {
+      max-width: 660px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .bonus-card {
+      background: var(--black);
+      border: 1px solid rgba(247,147,26,0.2);
+      border-radius: 12px;
+      padding: 24px 24px;
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+    }
+
+    .bonus-number {
+      min-width: 48px;
+      height: 48px;
+      background: linear-gradient(135deg, var(--orange), var(--orange-hi));
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--black);
+      flex-shrink: 0;
+    }
+
+    .bonus-content { flex: 1; }
+
+    .bonus-title {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--white);
+      margin-bottom: 8px;
+    }
+
+    .bonus-desc {
+      font-size: 15px;
+      color: #aaaaaa;
+      line-height: 1.65;
+      margin-bottom: 10px;
+    }
+
+    .bonus-value {
+      font-size: 13px;
+      color: var(--orange);
+      font-weight: 700;
+    }
+
+    /* ─── VALUE ─── */
+    #value {
+      background: var(--black);
+    }
+
+    /* ─── PRICING ─── */
+    #pricing {
+      background: var(--dark);
+    }
+
+    .pricing-box {
+      max-width: 560px;
+      margin: 0 auto;
+      background: var(--black);
+      border: 2px solid var(--orange);
+      border-radius: 16px;
+      padding: 48px 36px;
+      text-align: center;
+      box-shadow: 0 0 80px rgba(247,147,26,0.15);
+    }
+
+    .price-old {
+      font-size: 22px;
+      color: var(--text-muted);
+      text-decoration: line-through;
+      margin-bottom: 8px;
+    }
+
+    .price-current {
+      font-size: clamp(64px, 10vw, 96px);
+      font-weight: 800;
+      color: var(--orange);
+      line-height: 1;
+      text-shadow: 0 0 40px rgba(247,147,26,0.4);
+      margin-bottom: 8px;
+    }
+
+    .price-currency {
+      font-size: 32px;
+      font-weight: 800;
+      color: var(--orange);
+      vertical-align: super;
+    }
+
+    .payment-plan {
+      font-size: 16px;
+      color: #aaaaaa;
+      margin-bottom: 32px;
+    }
+
+    .mockup-box {
+      width: 100%;
+      max-width: 500px;
+      margin: 32px auto;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .mockup-box img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .payment-steps {
+      max-width: 480px;
+      margin: 24px auto;
+      text-align: center;
+    }
+
+    .payment-steps p {
+      font-size: 16px;
+      color: #cccccc;
+      line-height: 1.8;
+    }
+
+    /* ─── GUARANTEE ─── */
+    #guarantee {
+      background: var(--black);
+    }
+
+    .guarantee-box {
+      max-width: 580px;
+      margin: 0 auto;
+      background: var(--dark);
+      border: 1px solid rgba(247,147,26,0.2);
+      border-radius: 16px;
+      padding: 40px 32px;
+      text-align: center;
+    }
+
+    .guarantee-icon {
+      font-size: 56px;
+      margin-bottom: 20px;
+    }
+
+    /* ─── WHO IS IT FOR ─── */
+    #who {
+      background: var(--dark);
+    }
+
+    .who-list {
+      max-width: 660px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .who-item {
+      background: var(--black);
+      border: 1px solid rgba(247,147,26,0.12);
+      border-radius: 10px;
+      padding: 22px 24px;
+      font-size: 17px;
+      color: #dddddd;
+      line-height: 1.65;
+      text-align: right;
+    }
+
+    /* ─── FAQ ─── */
+    #faq {
+      background: var(--black);
+    }
+
+    .faq-list {
+      max-width: 660px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .faq-item {
+      background: var(--dark);
+      border: 1px solid rgba(255,255,255,0.07);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .faq-question {
+      width: 100%;
+      background: none;
+      border: none;
+      padding: 20px 24px;
+      text-align: right;
+      font-family: 'Assistant', sans-serif;
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--white);
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .faq-question::after {
+      content: '+';
+      font-size: 24px;
+      color: var(--orange);
+      flex-shrink: 0;
+      transition: transform 0.25s;
+    }
+
+    .faq-item.open .faq-question::after {
+      transform: rotate(45deg);
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.35s ease;
+      padding: 0 24px;
+      font-size: 16px;
+      color: #aaaaaa;
+      line-height: 1.75;
+    }
+
+    .faq-item.open .faq-answer {
+      max-height: 400px;
+      padding: 0 24px 20px;
+    }
+
+    /* ─── PERSONAL CLOSE ─── */
+    #personal {
+      background: var(--dark);
+    }
+
+    /* ─── REGISTER ─── */
+    #register {
+      background: var(--black);
+      position: relative;
+      overflow: hidden;
+    }
+
+    #register::before {
+      content: '';
+      position: absolute;
+      bottom: -100px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 700px;
+      height: 400px;
+      background: radial-gradient(ellipse, rgba(247,147,26,0.1) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    /* ─── STICKY MOBILE CTA ─── */
+    .sticky-cta {
+      display: none;
+      position: fixed;
+      bottom: 0;
+      right: 0;
+      left: 0;
+      background: var(--black);
+      border-top: 1px solid rgba(247,147,26,0.3);
+      padding: 12px 20px;
+      z-index: 999;
+      box-shadow: 0 -4px 30px rgba(247,147,26,0.12);
+    }
+
+    .sticky-cta a {
+      display: block;
+      background: linear-gradient(135deg, var(--orange), var(--orange-hi));
+      color: var(--black);
+      font-family: 'Assistant', sans-serif;
+      font-size: 17px;
+      font-weight: 800;
+      text-decoration: none;
+      text-align: center;
+      padding: 14px 24px;
+      border-radius: 8px;
+      box-shadow: 0 0 20px rgba(247,147,26,0.35);
+    }
+
+    /* ─── PLACEHOLDER ─── */
+    .img-placeholder {
+      width: 100%;
+      background: var(--dark2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 8px;
+      color: #555;
+      font-size: 14px;
+      font-family: 'Assistant', sans-serif;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    /* ─── MEDIA QUERIES ─── */
+    @media (max-width: 600px) {
+      section { padding: 60px 0; }
+      .headline-primary { font-size: 26px; }
+      .headline-secondary { font-size: 20px; }
+      .subheadline { font-size: 17px; }
+      .body-text { font-size: 16px; }
+      .highlight { font-size: 17px; }
+      .cta-primary { padding: 18px 32px; font-size: 18px; width: 100%; }
+      .pricing-box { padding: 36px 24px; }
+      .price-current { font-size: 72px; }
+      .bonus-card { flex-direction: column; }
+      .authority-img-half { width: 100%; }
+      .sticky-cta { display: block; }
+      body { padding-bottom: 76px; }
+    }
+
+    @media (min-width: 601px) {
+      .sticky-cta { display: none !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ══════════════════════════════════
+       HERO
+  ══════════════════════════════════ -->
+  <section id="hero">
+    <div class="container">
+
+      <p class="eyebrow">כפי שנראה:</p>
+      <div style="max-width:600px;margin:16px auto 0;border-radius:10px;overflow:hidden;border:1px solid rgba(247,147,26,0.15);">
+        <img src="images/תמנה 01 .png" alt="כפי שנראה ב" style="width:100%;height:auto;display:block;">
+      </div>
+
+      <p class="subheadline">ב-8 השנים האחרונות ליוויתי מעל 200 אנשים לעבר ההשקעה הראשונה שלהם בקריפטו — ועכשיו אני חושף…</p>
+
+      <h1 class="headline-primary">
+        איך כל אחד בלי ידע בהשקעות<br>
+        יכול לעשות את השקל הראשון מקריפטו<br>
+        <span style="color:var(--orange)">בהשקעה קטנה של 100 ש״ח בלבד?</span>
+      </h1>
+
+      <div class="highlight">
+        אחרי שהרווחתי מעל 1,000,000 ש״ח בקריפטו, הפסדתי הכל,<br>
+        נכנסתי לחובות של 250 אלף ש״ח וכיסיתי הכל בחזרה —<br>
+        אתה הולך לגלות איך
+      </div>
+
+      <div class="hero-media">
+        <img src="images/תמונה 0.png" alt="דור אופיר">
+      </div>
+
+      <a href="#register" class="cta-primary">כן, אני רוצה את השקל הראשון שלי בקריפטו ב-97 ש״ח</a>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       PROBLEM
+  ══════════════════════════════════ -->
+  <section id="problem">
+    <div class="container">
+      <div class="section-divider"></div>
+
+      <h2 class="headline-secondary">רגע לפני שנתחיל, חשוב שתדע!</h2>
+
+      <ul class="negatives-list">
+        <li>❌ אתה לא צריך הון עצמי של אלפי שקלים</li>
+        <li>❌ אתה לא צריך לנתח גרפים מסובכים או להבין בלוקצ׳יין</li>
+        <li>❌ ואתה לא צריך להיות גאון במספרים, השקעות או כסף…</li>
+      </ul>
+
+      <h3 class="subheadline">כדי להתחיל להשקיע בקריפטו</h3>
+      <div class="highlight">כבר היום.</div>
+
+      <p class="body-text">
+        אם יש לך ״רק״ 100 ש״ח פנויים וטלפון עם חיבור לאינטרנט…<br>
+        תוך 10 דקות אתה יכול להיכנס לעולם הקריפטו ולעשות את השקל הראשון שלך<br>
+        <strong style="color:var(--white)">בצורה בטוחה, אחראית ובלי מלכודות ונוכלויות.</strong>
+      </p>
+
+      <div class="video-wrapper">
+        <iframe
+          src="https://www.youtube.com/embed/1S04fZ3E2f8"
+          title="כמה פשוט לקנות מטבע קריפטו"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen>
+        </iframe>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       AUTHORITY
+  ══════════════════════════════════ -->
+  <section id="authority">
+    <div class="container">
+      <div class="section-divider"></div>
+
+      <p class="body-text" style="font-size:20px;color:var(--text-muted);">ולמה שתקשיב לי?</p>
+
+      <div class="authority-quote">
+        <p>״כי עד גיל 25 עשיתי כל טעות אפשרית<br>והספקתי להרוויח ולהפסיד מיליון שקל<br>מהשקעה בביטקוין…״</p>
+      </div>
+
+      <div class="authority-images-row">
+        <div class="authority-img-half">
+          <img src="images/תמונה 1.jfif" alt="דור אופיר">
+        </div>
+        <div class="authority-img-half">
+          <img src="images/תמונה 2.jpeg" alt="דור אופיר">
+        </div>
+      </div>
+
+      <p class="body-text">ומאז? הפכתי למומחה הקריפטו של ישראל:</p>
+
+      <div class="authority-img">
+        <img src="images/תמונה 3 .png" alt="כתבת מומחה קריפטו">
+      </div>
+
+      <p class="body-text" style="font-size:22px; color:var(--text-muted)">אז… נעים מאוד,</p>
+
+      <h2 class="headline-secondary">קוראים לי דור אופיר</h2>
+
+      <img src="images/תמונה 0.png" alt="דור אופיר" class="dor-photo">
+
+      <div class="credential-item">
+        <p class="body-text">👈 ב-8 השנים האחרונות ליוויתי מעל <strong style="color:var(--white)">200 משקיעים בתחילת דרכם</strong> לעבר ההשקעה הראשונה שלהם בקריפטו</p>
+        <div class="authority-img"><img src="images/תמונה 4.png" alt="עדויות תלמידים"></div>
+      </div>
+
+      <div class="credential-item">
+        <p class="body-text">👈 כתבתי <strong style="color:var(--white)">מאות כתבות קריפטו בוואלה פיננסים ומעריב</strong> ועזרתי לעשרות אלפי ישראלים לעשות את הצעדים הראשונים בתחום</p>
+        <div class="authority-img"><img src="images/תמונה 5.png" alt="כתבות וואלה"></div>
+      </div>
+
+      <div class="credential-item">
+        <p class="body-text">👈 הייתי <strong style="color:var(--white)">פרשן קריפטו קבוע ב-103FM</strong> לצד ענת דוידוב ובנוסף הופעתי מספר פעמים בערוצי הכלכלה של ישראל…</p>
+        <div class="authority-images-row">
+          <div class="authority-img-half"><img src="images/תמונה 6.png" alt="103FM"></div>
+          <div class="authority-img-half"><img src="images/תמונה 7.png" alt="ערוצי כלכלה"></div>
+        </div>
+      </div>
+
+      <div class="credential-item">
+        <p class="body-text">👈 עבדתי עם <strong style="color:var(--white)">עשרות חברות קריפטו בינלאומיות מוכרות</strong> על פרויקטים בשווי מיליארדי דולרים</p>
+        <div class="authority-img"><img src="images/תמונה 8.png" alt="חברות קריפטו בינלאומיות"></div>
+      </div>
+
+      <div class="anti-guru-box">
+        <p class="body-text" style="margin-bottom:16px">ויחד עם כל זה? כדאי שתדע:</p>
+        <p class="body-text" style="color:var(--text-muted)">אני לא גורו עם פרארי בחנייה שמתיימר למכור לך התעשרות מהירה באפס מאמץ…</p>
+        <div class="highlight">אבל אני כן הולך לתת לך הזדמנות<br>להרוויח את השקל הראשון שלך מקריפטו<br>בהשקעה קטנה וסולידית של 100 ש״ח בלבד.</div>
+        <p class="body-text">כן…<br>
+        גם אם אתה לא מבין כלום בשוק ההון, מניות או קריפטו,<br>
+        גם אם מעולם לא יצא לך לקנות מטבע דיגיטלי<br>
+        וגם אם ניסית, הפסדת ונכווית בעבר…</p>
+      </div>
+
+      <a href="#register" class="cta-primary">אני רוצה להתחיל עכשיו ←</a>
+
+      <div class="proof-image" style="margin-top:32px">
+        <img src="images/תמונה 9.png" alt="עדויות תלמידים">
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       UNIQUE MECHANISM
+  ══════════════════════════════════ -->
+  <section id="mechanism">
+    <div class="container">
+      <div class="section-divider"></div>
+
+      <p class="subheadline">אז הגיע הזמן ש…</p>
+      <h2 class="headline-secondary">תכיר את הנדל״ן החדש — קריפטו.</h2>
+
+      <p class="text-emotional">
+        כי בזמן שאתה מחפש איפה להשקיע את הכסף שלך<br>
+        ולייצר מקסימום תשואה באפיקי ההשקעה המסורתיים…<br><br>
+        חברות, ארגונים וממשלות עם תקציבים של מיליארדים<br>
+        כבר מתחילות להתעשר על חשבונך<br><br>
+        ואתה? עדיין תקוע בעולם ההשקעות הישן…
+      </p>
+
+      <h3 class="subheadline">המהפכה הדיגיטלית קורית לך מתחת לאף…</h3>
+
+      <p class="body-text">
+        ואני לא מדבר על AI.<br>
+        ממש עכשיו, תוך כדי שאני כותב לך את השורות האלו,<br>
+        קרנות פנסיה וגופים פיננסים בינלאומיים שמנהלים מליארדי דולרים<br>
+        בונים ומכינים את התשתיות
+      </p>
+
+      <div class="highlight">״לכסף החדש״ שהולך לכבוש את העולם…</div>
+
+      <p class="body-text">קח לדוגמה את…</p>
+
+      <div class="companies-grid">
+
+        <div class="company-block">
+          <div class="company-name">BlackRock</div>
+          <img src="images/תמונה 10.png" alt="BlackRock">
+          <p class="body-text" style="text-align:center">חברת ניהול הנכסים הגדולה בעולם,</p>
+          <p class="company-stat">שמנהלת כיום מעל 10 טריליון דולר וקרנות פנסיה של מיליוני אמריקאים</p>
+          <p class="company-stat">השיקה קרן סל מבוססת ביטקוין שמוערכת כיום בשווי של 56 מיליארד דולר!</p>
+        </div>
+
+        <div class="company-block">
+          <div class="company-name">Goldman Sachs.</div>
+          <img src="images/תמונה 11.png" alt="Goldman Sachs">
+          <p class="body-text" style="text-align:center">הבנק שמייעץ לממשלות ולטריליונרים.<br>ב-2017 הם צחקו ואמרו שביטקוין הוא ספקולציה שלא מתאימה לתיקי השקעה.<br>ונחש מה?</p>
+          <p class="company-stat">ב-2025 גילו בדיווח רשמי שהבנק מחזיק 1.1 מיליארד דולר בביטקוין.</p>
+        </div>
+
+        <div class="company-block">
+          <div class="company-name" style="font-size:20px">ואם כל זה לא מספיק…</div>
+          <p class="body-text" style="text-align:center">נשיא ארה״ב טראמפ חתם בבית הלבן</p>
+          <p class="company-stat">על צו נשיאותי רשמי שהופך את ביטקוין לנכס אסטרטגי של ממשלת ארה"ב.<br>בדיוק כמו נפט וזהב…</p>
+          <img src="images/תמונה 12.png" alt="טראמפ וביטקוין" style="margin-top:16px">
+          <div class="highlight" style="margin-top:16px">״אומת הקריפטו של העולם״ הוא קרא להם…</div>
+        </div>
+
+      </div>
+
+      <h3 class="subheadline" style="margin-top:56px">אתה מבין מה קורה פה?</h3>
+
+      <ul class="inside-list">
+        <li>הבנקים שצחקו על ביטקוין? <span class="bold-orange">בפנים.</span></li>
+        <li>ממשלות שאמרו: "אין רגולציה" <span class="bold-orange">בפנים.</span></li>
+        <li>קרנות פנסיה וגופים פיננסים ענקיים ברחבי העולם <span class="bold-orange">בפנים.</span></li>
+      </ul>
+
+      <div class="highlight" style="margin-top:32px; color:var(--white); font-size:22px">ורק אתה? עדיין בחוץ...</div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       REAL ESTATE / PROBLEM 2
+  ══════════════════════════════════ -->
+  <section id="real-estate">
+    <div class="container">
+      <div class="section-divider"></div>
+
+      <div class="re-quote">
+        ״ביטקוין ב-2026 זה כמו<br>
+        <span>נדל״ן בשנות ה-2000…״</span>
+      </div>
+
+      <p class="text-emotional">
+        בטח גם אתה שמעת מההורים שלך משפטים כמו:<br>
+        ״אם רק הייתי מספיק חכם להשקיע בזמן…״<br>
+        ״אם רק היה לי מספיק כסף…״<br><br>
+        שנינו יודעים שאבא שלך מתחרט שלא<br>
+        קנה דירה בתל אביב לפני 20 שנה…<br><br>
+        דירה שעלתה אז 400,000 שקל<br>
+        שווה היום מעל 4 מיליון…
+      </p>
+
+      <p class="body-text">
+        מי שקנה בשנות ה-2000 עלה על הגל והצליח לייצר הון…<br>
+        מי ש"חיכה לראות מה יקרה"?
+      </p>
+
+      <div class="highlight">עדיין מחכה…</div>
+
+      <h3 class="subheadline">זה יום המזל שלך…</h3>
+
+      <p class="body-text">
+        כי בזמן שאתה עדיין מתלבט איך לחסוך לפחות 500,000 ש״ח כדי לקנות דירה בישראל…<br>
+        או באיזה מדד או מניה כדאי להשקיע כדי לעשות יותר מ-10%-15% תשואה בשנה…
+      </p>
+
+      <h3 class="subheadline">נוצרה הזדמנות נדירה לרכב על<br>גל הנדל״ן החדש של 2026…</h3>
+
+      <p class="body-text">
+        וכמו שכבר אמרתי לך —<br>
+        גם אם אין לך הון עצמי של עשרות אלפי שקלים להשקיע,<br>
+        גם אם אתה שונא גרפים ותרשימים מורכבים,<br>
+        וגם אם שמעת שביטקוין קריפטו ומטבעות דיגיטליים זה מסוכן…
+      </p>
+
+      <p class="body-text">המשימה שלי פשוטה והיא:</p>
+
+      <div class="highlight" style="font-size:clamp(22px,4vw,32px)">״להביא ביטקוין לכל סלון בישראל״</div>
+
+      <p class="body-text" style="margin-top:32px">
+        אז…<br>
+        אחרי יותר מ-8 שנים שבהן הספקתי:<br>
+        להיות על גג העולם להרוויח מיליון ש״ח ואז להפסיד את התחתונים בשניה…<br>
+        לסקר את עולם הקריפטו ולכתוב מאות אם לא אלפי כתבות בנושא מאז 2017 ועד היום…<br>
+        וללוות מעל 200 תלמידים עם אפס רקע וניסיון בהשקעות ולהכניס אותם לעולם הקריפטו
+      </p>
+
+      <h3 class="subheadline">החלטתי להרים את הכפפה</h3>
+
+      <p class="body-text">
+        ולאפשר לכל אדם ומשפחה בישראל להיכנס לעולם הכסף החדש<br>
+        בצורה קלה פשוטה ונגישה<br>
+        בלי ליפול למלכודות ונוכלויות שיגרמו לך להפסיד הכל…
+      </p>
+
+      <p class="text-personal">אז עכשיו… אני ממש מתרגש וגאה להציג את המאסטרקלאס…</p>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       OFFER
+  ══════════════════════════════════ -->
+  <section id="offer">
+    <div class="container">
+      <div class="section-divider"></div>
+
+      <div class="product-mockup">
+        <img src="images/תמונה 13.png" alt="מאסטרקלאס השקל הראשון">
+      </div>
+
+      <h1 class="headline-primary">השקל הראשון שלי בקריפטו</h1>
+
+      <p class="subheadline">
+        מאסטרקלאס שיקח אותך יד ביד לעשות את השקל הראשון שלך בקריפטו<br>
+        בהשקעה קטנה של 100 ש״ח<br>
+        גם אם אין לך שום ידע קודם בהשקעות…
+      </p>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       BENEFITS
+  ══════════════════════════════════ -->
+  <section id="benefits">
+    <div class="container">
+      <div class="section-divider"></div>
+
+      <h2 class="headline-secondary">כבר בסוף המאסטרקלאס תדע…</h2>
+
+      <ul class="benefit-list">
+        <li class="benefit-item">✅ <strong>2 המסלולים להשקיע בקריפטו</strong> — תכיר את 2 הדרכים לקנות, לסחור ולהשתמש בקריפטו בעולם החדש, תבין בדיוק מה ההבדלים ומה היתרונות</li>
+        <li class="benefit-item">✅ <strong>איך קונים קריפטו בישראל</strong> — צעד אחרי צעד בלי תיאוריה, בלי גרפים — תכלס הדגמה מעשית איך כל אחד בלי רקע, ידע או הבנה בהשקעות יכול לעשות את זה</li>
+        <li class="benefit-item">✅ <strong>איפה ״לחסוך״ את הקריפטו שלך</strong> — תבין בדיוק איפה המטבעות הדיגיטליים שלך יושבים, ואיך לשמור עליהם בטוחים</li>
+        <li class="benefit-item">✅ <strong>מפת הטעויות</strong> — אחרי שהפסדתי כמעט 1 מיליון ש״ח, תכיר ותדע בדיוק מה מותר ומה אסור ואיך תוכל להמשיך להרוויח מקריפטו גם אם השוק משתנה</li>
+      </ul>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       SOCIAL PROOF
+  ══════════════════════════════════ -->
+  <section id="social-proof">
+    <div class="container">
+      <div class="section-divider"></div>
+
+      <h3 class="subheadline">בדיוק כמו שהם עשו:</h3>
+
+      <div class="proof-image">
+        <img src="images/תמונה 9.png" alt="עדויות תלמידים">
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       CURRICULUM
+  ══════════════════════════════════ -->
+  <section id="curriculum">
+    <div class="container">
+      <div class="section-divider"></div>
+
+      <h2 class="headline-secondary">והנה חלק ממה שמחכה לך בפנים:</h2>
+
+      <div class="modules-list">
+
+        <div class="module-card">
+          <div class="module-number">פרק 1</div>
+          <div class="module-title">מה זה ביטקוין וקריפטו תכל'ס?</div>
+          <div class="module-desc">בלי מושגים מסובכים ובלי חפירות טכניות. בפרק הזה תבין איך נולדה קטגוריית נכסים חדשה שמושכת אליה משקיעים, חברות ומדינות בכל העולם.</div>
+          <ul class="module-bullets">
+            <li>סוף סוף תבין על מה כולם מדברים</li>
+            <li>תראה את התמונה הגדולה בלי ללכת לאיבוד במונחים טכניים</li>
+            <li>תקבל בסיס חזק שיאפשר לך להבין את שאר החומר</li>
+          </ul>
+        </div>
+
+        <div class="module-card">
+          <div class="module-number">פרק 2</div>
+          <div class="module-title">הדרך הפשוטה להשקיע</div>
+          <div class="module-desc">תגלה ותבין מה הן קרנות סל, מניות וחברות ציבוריות בתחום הקריפטו, איך הן עובדות, ואיך ניתן להיחשף לשוק גם בלי לפתוח ארנק או להתעסק בטכנולוגיה.</div>
+          <ul class="module-bullets">
+            <li>תגלה מה הדרך הפשוטה ביותר להתחיל</li>
+            <li>תכיר את כל אפשרויות החשיפה הקיימות כיום</li>
+            <li>תכיר את ההבדל בין השקעה דרך שוק ההון לבין החזקה ישירה</li>
+          </ul>
+        </div>
+
+        <div class="module-card">
+          <div class="module-number">פרק 3</div>
+          <div class="module-title">להיות הבנק של עצמך</div>
+          <div class="module-desc">תבין מה זה ארנק קריפטו, איך הוא עובד, ומה המשמעות של בעלות ישירה על נכסים דיגיטליים. נבין את ההבדל בין להחזיק מוצר פיננסי לבין להחזיק את הנכס עצמו.</div>
+          <ul class="module-bullets">
+            <li>תבין מה זה באמת אומר להחזיק קריפטו</li>
+            <li>תכיר את היתרונות והחסרונות של עצמאות פיננסית</li>
+            <li>תדע מה המשמעות של "Not Your Keys, Not Your Coins"</li>
+          </ul>
+        </div>
+
+        <div class="module-card">
+          <div class="module-number">פרק 4</div>
+          <div class="module-title">פרקטיקה וביצוע</div>
+          <div class="module-desc">כאן מפסיקים לדבר ומתחילים לעשות. נפתח יחד ארנק, נרכוש ביטקוין, נבצע העברה ראשונה ונלמד איך להחזיק את הנכסים בצורה בטוחה ופשוטה.</div>
+          <ul class="module-bullets">
+            <li>תעשה את הצעד הראשון בליווי מלא</li>
+            <li>תפסיק לפחד מהפן הטכני גם אם אין לך ידע או רקע טכנולוגי</li>
+            <li>תבין איך נראה התהליך בפועל</li>
+          </ul>
+        </div>
+
+        <div class="module-card">
+          <div class="module-number">פרק 5</div>
+          <div class="module-title">ישראל, בנקים ומה שביניהם</div>
+          <div class="module-desc">נכיר איך הרשויות, הבנקים והמערכת הפיננסית בישראל מתייחסים לעולם הקריפטו, אילו טעויות כדאי להימנע מהן, ומה חשוב לדעת לפני שמתחילים לפעול.</div>
+          <ul class="module-bullets">
+            <li>תכיר את המציאות הישראלית לפני שאתה פועל</li>
+            <li>תבין את ההשלכות האפשריות מול הבנקים</li>
+            <li>תדע מה הם "מסלולים ירוקים" ומה עלול לגרום לבעיות</li>
+          </ul>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       BONUSES
+  ══════════════════════════════════ -->
+  <section id="bonuses">
+    <div class="container">
+      <div class="section-divider"></div>
+
+      <h3 class="subheadline">וזה לא הכל…</h3>
+      <p class="body-text">כי ברגע שאתה נכנס לתוכנית אתה מקבל גם בונוסים שווים:</p>
+
+      <div class="bonus-stack">
+
+        <div class="bonus-card">
+          <div class="bonus-number">1</div>
+          <div class="bonus-content">
+            <div class="bonus-title">מפת הקריפטו</div>
+            <div class="bonus-desc">המפה שתראה לך את כל אפשרויות הרכישה והחזקה של הקריפטו בצורה ממוקדת פשוטה וקלה להבנה</div>
+            <div class="bonus-value">שווי הבונוס: 99 ש״ח | בשבילך בחינם 🎁</div>
+          </div>
+        </div>
+
+        <div class="bonus-card">
+          <div class="bonus-number">2</div>
+          <div class="bonus-content">
+            <div class="bonus-title">10 הדיברות של עולם הקריפטו</div>
+            <div class="bonus-desc">אחרי שהפסדתי כמעט מיליון ש״ח מהשקעות בקריפטו, ריכזתי טעויות, לקחים ותובנות שגיליתי בדרך הקשה ב-8 השנים האחרונות…</div>
+            <div class="bonus-value">שווי הבונוס: 99 ש״ח | בשבילך בחינם 🎁</div>
+          </div>
+        </div>
+
+        <div class="bonus-card">
+          <div class="bonus-number">3</div>
+          <div class="bonus-content">
+            <div class="bonus-title">צ׳קליסט ההשקעה הראשונה שלי</div>
+            <div class="bonus-desc">תקבל ממני צ׳קליסט שיראה לך צעד אחרי צעד איך לקנות את המטבע הראשון שלך בצורה פשוטה וקלה… תוך 10 דקות אתה יכול להשקיע כבר במטבע הראשון שלך.</div>
+            <div class="bonus-value">שווי הבונוס: 99 ש״ח | בשבילך בחינם 🎁</div>
+          </div>
+        </div>
+
+        <div class="bonus-card">
+          <div class="bonus-number">4</div>
+          <div class="bonus-content">
+            <div class="bonus-title">קהילת וואטסאפ סגורה לתלמידי הקורס</div>
+            <div class="bonus-desc">קבוצת וואטסאפ סגורה לתלמידי הקורס בלבד שבה תוכלו לשאול שאלות ולקבל מענה על כל הנושאים שעדיין לא ברורים לכם</div>
+            <div class="bonus-value">שווי הבונוס: 499 ש״ח | בשבילך בחינם 🎁</div>
+          </div>
+        </div>
+
+        <div class="bonus-card">
+          <div class="bonus-number">5</div>
+          <div class="bonus-content">
+            <div class="bonus-title">הצצה למאחורי הקלעים</div>
+            <div class="bonus-desc">כל חודש תקבלו עדכון לייב ישירות ממני — איפה אני בוחר להשקיע את הכסף שלי בקריפטו, איזה מטבעות? למה בחרתי דווקא בהם? ומה השתנה בחודש האחרון בעולם הקריפטו?</div>
+            <div class="bonus-value">שווי הבונוס: 499 ש״ח | בשבילך בחינם 🎁</div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       VALUE
+  ══════════════════════════════════ -->
+  <section id="value">
+    <div class="container">
+      <div class="section-divider"></div>
+
+      <h3 class="subheadline">שווי כל התוכנית יחד עם הבונוסים הוא…</h3>
+      <div class="price-old" style="text-align:center; font-size:28px">1,295 ש״ח</div>
+
+      <p class="body-text" style="margin-top:24px">
+        אבל…<br>
+        זה לא המחיר שאני הולך לבקש ממך היום.<br>
+        כמו שאתה מבין, יש לי מטרה אחת והיא:
+      </p>
+
+      <h3 class="subheadline">להביא ביטקוין לכל בית בישראל.</h3>
+
+      <p class="body-text">
+        לכן…<br>
+        ניסיתי לחשוב מה המחיר הכי נגיש ופייר שאני יכול לתת לך על המאסטרקלאס:
+      </p>
+
+      <div class="highlight">השקל הראשון שלי בקריפטו…</div>
+
+      <p class="body-text">והאמת? החלטתי להשתגע…<br>למרות ששווי המאסטרקלאס הוא 1,295 ש״ח — ההשקעה שלך בתוכנית היא רק…</p>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       PRICING
+  ══════════════════════════════════ -->
+  <section id="pricing">
+    <div class="container">
+
+      <div class="pricing-box">
+        <div class="price-old">~~1,295 ש״ח~~</div>
+        <div class="price-current"><span class="price-currency">₪</span>97</div>
+        <div class="payment-plan">או ב-3 תשלומים קטנים של 33 ש״ח בחודש<br><span style="color:#777">(פחות מקפה ומאפה בתל אביב…)</span></div>
+
+        <a href="#register" class="cta-primary">כן, אני רוצה את השקל הראשון שלי בקריפטו ←</a>
+
+        <div class="payment-steps" style="margin-top:24px">
+          <p>
+            כל מה שאתה צריך לעשות זה…<br>
+            למלא את הפרטים שלך כאן למטה,<br>
+            לעבור לדף תשלום מאובטח ולמלא את פרטי האשראי<br>
+            <strong style="color:var(--white)">ותוך 17 שניות תקבל גישה מלאה למאסטרקלאס אלייך למייל</strong>
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       GUARANTEE
+  ══════════════════════════════════ -->
+  <section id="guarantee">
+    <div class="container">
+      <div class="section-divider"></div>
+
+      <h2 class="headline-secondary">אחריות 0% סיכון:</h2>
+
+      <div class="guarantee-box">
+        <div class="guarantee-icon">🛡️</div>
+
+        <p class="body-text">
+          תבין — במהלך הקריירה שלי בקריפטו הפסדתי מעל 750,000 שקל בגלל החלטות לא נכונות…<br>
+          אני יודע בדיוק איך זה מרגיש להשקיע את הכסף שלך ובסוף?<br>
+          להפסיד הכל ולצאת בלי כלום…
+        </p>
+
+        <p class="body-text">לכן אני עושה את זה פשוט:</p>
+
+        <p class="body-text">
+          אם קנית את המאסטרקלאס וצפית בתוכן<br>
+          ומסיבה כלשהי לא התחברת, לא קיבלת מספיק ערך<br>
+          או כל סיבה אחרת שעולה לך בראש —<br>
+          כתוב לי למייל
+        </p>
+
+        <div class="highlight">ואני מחזיר לך את הכסף<br>בלי שאלות ובלי ויכוחים…</div>
+
+        <p class="body-text">
+          כי כמו שאתה מבין — המטרה שלי היא לתת לך כל מה שאתה צריך<br>
+          כדי להתחיל להשקיע בקריפטו<br>
+          ואם לא קיבלת את מה שרצית — לא מגיע לי כסף…
+        </p>
+
+        <div class="highlight" style="font-size:20px">כל הסיכון עליי. לך נותר רק להרוויח…</div>
+
+        <p class="text-personal" style="margin-top:16px">מקסימום ניפגש בהמשך לתוכנית הליווי האישית שלי 😉</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       WHO IS IT FOR
+  ══════════════════════════════════ -->
+  <section id="who">
+    <div class="container">
+      <div class="section-divider"></div>
+
+      <h2 class="headline-secondary">למי זה מתאים?</h2>
+
+      <div class="who-list">
+
+        <div class="who-item">
+          👈 <strong>שכיר או עצמאי שחוסך כל חודש</strong> — יש לך כסף בצד, אתה יודע שהוא שוכב בבנק ולא עושה כלום, שמעת על ביטקוין אלף פעמים, אבל עדיין לא עשית את הצעד כי לא ידעת מאיפה מתחילים...
+        </div>
+
+        <div class="who-item">
+          👈 <strong>מי שניסה להשקיע בעבר ונכווה</strong> — הבטיחו לך הרים וגבהות אבל בסוף אכלת את הכובע ואולי גם הפסדת כמה שקלים ומאז החלטת שזה "לא בשבילך" — למרות שאתה יודע שאתה צריך להשקיע את הכסף…
+        </div>
+
+        <div class="who-item">
+          👈 <strong>מי שמבין שיש פה משהו גדול</strong> — אבל תכלס? לא יודע מאיפה להתחיל ואיך לעשות את הצעד הראשון…
+        </div>
+
+        <div class="who-item">
+          👈 <strong>מי שסקפטי מרוב הבטחות וקורסים להתעשרות מהירה</strong> — ראית מספיק מכוניות יוקרה, סטפות בצבע כחול וים מנטורים שמבטיחים לך מיליונים תוך חודש — אתה מחפש מישהו שעבר את זה בעצמו, עשה טעויות, ומדבר בגובה העיניים…
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       FAQ
+  ══════════════════════════════════ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-divider"></div>
+
+      <h2 class="headline-secondary">יכול להיות שיש לך שאלה אחרונה כמו…</h2>
+
+      <div class="faq-list">
+
+        <div class="faq-item">
+          <button class="faq-question">אני צריך להבין בביטקוין, בלוקצ'יין וטכנולוגיה כדי להתחיל?</button>
+          <div class="faq-answer">ממש לא. המאסטרקלאס נבנה במיוחד למי שמרגיש שהוא "מאחור" או שכל התחום נשמע מסובך מדי. במקום להיכנס לעומק הטכנולוגיה, נתמקד במה שחשוב באמת — איך נחשפים לקריפטו, מה האפשרויות שעומדות בפניך, ואיך עושים את זה בצורה פשוטה ובטוחה, והכי חשוב — פרקטית!</div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">מה אם אני לא רוצה להסתבך עם ארנקים ומפתחות פרטיים?</button>
+          <div class="faq-answer">זו בדיוק אחת הנקודות המרכזיות שאני מתמקד בהן במאסטרקלאס. תלמדו מה ההבדל בין חשיפה דרך קרנות סל, מניות ומוצרים מסורתיים לבין החזקה ישירה של קריפטו. המטרה היא לא לשכנע אתכם לבחור צד, אלא להבין את היתרונות והחסרונות של כל מסלול, ולבחור את מה שמתאים לכם.</div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">האם אתה מלמד אותי במה להשקיע או איזה מטבע לקנות?</button>
+          <div class="faq-answer">לא. המטרה פה היא להנגיש הבנה, כלים וביטחון לקבל החלטות בעצמכם. לא תקבלו "המלצות חמות" או רשימת מטבעות לקנייה, אלא מסגרת חשיבה שתעזור לכם להבין את האפשרויות, הסיכונים והמשמעויות של כל בחירה. לאחר מכן, בקהילת הוואצאפ, הדברים המעניינים יותר קורים — שם אשתף בכל קבלת ההחלטות שלי.</div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       PERSONAL CLOSE
+  ══════════════════════════════════ -->
+  <section id="personal">
+    <div class="container">
+      <div class="section-divider"></div>
+
+      <h2 class="headline-secondary">כמה מילים אחרונות לסיום</h2>
+
+      <p class="text-personal" style="font-size:19px; max-width:600px; margin:0 auto 24px">
+        בתור אחד שכבר ראה הכל, חווה הכל, את הטוב והרע שלתחום הקריפטו יש להציע — אני יכול להגיד לך בביטחון מלא:
+        העולם משתנה בקצב מסחרר, והבסיס שעליו יושבת הכלכלה כולה
+      </p>
+
+      <div class="highlight" style="font-size:clamp(26px,5vw,42px)">משתנה עכשיו.</div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       REGISTER / FINAL CTA
+  ══════════════════════════════════ -->
+  <section id="register">
+    <div class="container">
+      <div class="section-divider"></div>
+
+      <h2 class="headline-secondary">אז רק אם אתה מוכן לעשות את השקל הראשון שלך בקריפטו…</h2>
+
+      <p class="body-text">
+        בלי לסכן או להמר על התחתונים,<br>
+        בלי לקרוא ולנתח גרפים<br>
+        ובלי להיות גאון במספרים
+      </p>
+
+      <p class="body-text">
+        כל מה שאתה צריך לעשות זה…<br>
+        למלא את הפרטים שלך כאן למטה,<br>
+        לעבור לדף תשלום מאובטח ולמלא את פרטי האשראי<br>
+        <strong style="color:var(--white)">ותוך 17 שניות תקבל גישה מלאה למאסטרקלאס אלייך למייל</strong>
+      </p>
+
+      <a href="#register" class="cta-primary" style="font-size:clamp(18px,3vw,22px); padding:22px 52px; margin:40px auto">
+        כן, אני רוצה את השקל הראשון שלי בקריפטו ב-97 ש״ח ←
+      </a>
+
+      <p class="payment-plan" style="text-align:center; margin-top:-16px">או ב-3 תשלומים קטנים של 33 ש״ח בחודש</p>
+
+    </div>
+  </section>
+
+  <!-- ──────────────────────────────────
+       STICKY MOBILE CTA
+  ────────────────────────────────── -->
+  <div class="sticky-cta">
+    <a href="#register">כן, אני רוצה את השקל הראשון שלי ב-97 ש״ח ←</a>
+  </div>
+
+  <!-- ──────────────────────────────────
+       FAQ ACCORDION JS
+  ────────────────────────────────── -->
+  <script>
+    document.querySelectorAll('.faq-question').forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        var item = this.closest('.faq-item');
+        var isOpen = item.classList.contains('open');
+        document.querySelectorAll('.faq-item').forEach(function(i) { i.classList.remove('open'); });
+        if (!isOpen) item.classList.add('open');
+      });
+    });
+  </script>
+
+</body>
+</html>
